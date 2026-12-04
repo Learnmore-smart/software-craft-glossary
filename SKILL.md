@@ -1,6 +1,6 @@
 ---
 name: software-craft-glossary
-description: Named software-craft concepts for building and reviewing better software — UX perception, interaction feel, input forgiveness, layout stability, resilience, concurrency, consistency, performance, measurement, and product evolution. Use when a problem needs the right vocabulary, when reviewing UX or architecture tradeoffs, or when a named concept can sharpen design and implementation decisions.
+description: Named software-craft concepts for building and reviewing better software — UX perception, interaction feel, input forgiveness, layout and visual stability, copy clarity, resilience, concurrency, consistency, performance, measurement, product judgment, and product evolution. Use when a problem needs the right vocabulary, when reviewing UX or architecture tradeoffs, or when a named concept can sharpen design and implementation decisions.
 argument-hint: "[problem, surface, or term]"
 triggers:
   - user
@@ -32,12 +32,15 @@ Use this skill as a vocabulary-driven design and review lens. The goal is not to
 | Labels, navigation, findability, disclosure, hierarchy | `terms/ux/navigation-and-information-architecture.md` |
 | Loading, server round-trips, optimistic updates, stale data, rollback | `terms/ux/async-states-and-feedback.md` |
 | Content jumping, CLS, reserved space, font/hydration shifts | `terms/ux/layout-stability.md` |
+| Visual hierarchy, design tokens, alignment, radii, numerals, information density | `terms/ux/visual-consistency-and-density.md` |
+| Microcopy, action labels, content ordering, concise interface language | `terms/ux/copy-and-content-clarity.md` |
 | Keyboard, screen readers, motion sensitivity, contrast, zoom, inclusive interaction | `terms/ux/accessibility-and-inclusion.md` |
 | Partial failure, retries, degradation, flow control, overload | `terms/resilience/failure-design-and-flow-control.md` |
 | Progress guarantees, deadlock, race conditions, concurrency correctness | `terms/systems/concurrency-and-progress.md` |
 | Replicas, consistency, consensus, distributed correctness | `terms/systems/consistency-and-distribution.md` |
 | Tail latency, queues, bottlenecks, saturation, resource behavior | `terms/systems/performance-and-resource-flow.md` |
 | Empty evidence, misleading metrics, false positives, measurement traps | `terms/logic-and-measurement/truth-evidence-and-metrics.md` |
+| Jobs to be done, activation, defaults, capability growth, friction, product quality | `terms/product-and-evolution/product-judgment-and-adoption.md` |
 | Compatibility, contracts, rollout, deprecation, software evolution | `terms/product-and-evolution/contracts-and-change.md` |
 
 The master index is `terms/README.md`.
