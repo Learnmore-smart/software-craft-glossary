@@ -127,3 +127,63 @@ Concepts for networked software, uncertain timing, and user trust while work is 
 **Verify.** Measure time to first useful interaction and inspect request/render order on realistic networks.
 
 **Adjacent.** Perceived latency, skeleton screen, progressive enhancement, bottleneck.
+
+### Prefetch on intent
+
+**Meaning.** Loading likely next data or code when the user signals intent—such as hovering, focusing, scrolling near, or selecting—before the final click or navigation.
+
+**Use.** Navigation, search results, menus, media, pagination, and multi-step flows where the next action is highly predictable.
+
+**Ask.** Which intent signals are reliable enough to justify speculative work, and what should happen when the prediction is wrong?
+
+**Moves.** Prefetch on hover, focus, visibility, or selection; cap speculative work; cancel stale requests; respect data-saver and reduced-resource contexts.
+
+**Verify.** Compare click-to-content latency before and after prefetching, and monitor wasted bytes, server load, cache hit rate, and mispredictions.
+
+**Adjacent.** Perceived latency, loading priority, stale-while-revalidate, optimistic UI.
+
+
+### Animate the result, not the wait
+
+**Meaning.** Motion should explain what changed when work completes rather than decorate the waiting period. A meaningful transition preserves continuity; a busy spinner only fills time.
+
+**Use.** Loaded content, mutations, list insertions, completion states, navigation, and asynchronous updates.
+
+**Ask.** When the result arrives, can the user see what appeared, changed, moved, or disappeared?
+
+**Moves.** Use short entrance, exit, and layout transitions for the resulting state; avoid celebratory or looping animation that delays access to the result.
+
+**Verify.** Inspect interaction recordings: the first useful result should arrive as early as possible, and motion should clarify rather than extend the wait.
+
+**Adjacent.** Perceived latency, skeleton screen, spatial continuity, interruptibility.
+
+
+### Complete state coverage
+
+**Meaning.** Every important interface state is designed, not only the happy path: empty, loading, partial, error, offline, permission-denied, success, and edge-case content.
+
+**Use.** New screens, asynchronous data, form flows, dashboards, integrations, search, and any feature with variable data or permissions.
+
+**Ask.** What does the user see when there is no data, partial data, slow data, stale data, denied access, or a failed mutation?
+
+**Moves.** Enumerate states before implementation, design transitions between them, write copy for each state, and make recovery actions visible.
+
+**Verify.** Exercise the matrix in tests or storybook-style fixtures; verify that no state renders as a blank, broken, or misleading screen.
+
+**Adjacent.** Empty state, graceful degradation, error prevention and recovery, optimistic UI.
+
+
+### Empty state
+
+**Meaning.** The designed experience shown when a valid screen has nothing to display yet. A good empty state explains what the space is for and how to make it useful.
+
+**Use.** New accounts, cleared filters, blank lists, zero search results, unused features, and first-run experiences.
+
+**Ask.** Does “nothing” mean the user has not started, there is no matching data, permission is missing, or loading has not finished?
+
+**Moves.** State the situation plainly, show one useful next action, offer examples or templates when helpful, and avoid fake success or dead-end copy.
+
+**Verify.** Create zero-data, no-result, and permission-limited fixtures; verify that each empty state is distinguishable and actionable.
+
+**Adjacent.** Complete state coverage, microcopy, onboarding, sensible defaults.
+

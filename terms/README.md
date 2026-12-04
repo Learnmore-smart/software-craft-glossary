@@ -12,6 +12,8 @@ Read the smallest relevant file first. Entries are intentionally concise and pra
 | [`ux/navigation-and-information-architecture.md`](ux/navigation-and-information-architecture.md) | Findability, labels, hierarchy, disclosure | information scent, progressive disclosure, wayfinding |
 | [`ux/async-states-and-feedback.md`](ux/async-states-and-feedback.md) | Loading, optimistic updates, rollback, stale data | optimistic UI, skeleton screen, rollback, stale-while-revalidate |
 | [`ux/layout-stability.md`](ux/layout-stability.md) | Layout shift, reserved space, font and hydration movement | CLS, scroll anchoring, hydration shift, late-injected UI |
+| [`ux/visual-consistency-and-density.md`](ux/visual-consistency-and-density.md) | Visual hierarchy, identity, tokens, alignment, typography, density | stable identity, design tokens, optical alignment, information density |
+| [`ux/copy-and-content-clarity.md`](ux/copy-and-content-clarity.md) | Interface language, action labels, scanability | microcopy, verb-first labels, front-loading |
 | [`ux/accessibility-and-inclusion.md`](ux/accessibility-and-inclusion.md) | Inclusive interaction and perception | keyboard operability, reduced motion, focus visibility |
 
 ## Resilience, systems, and performance
@@ -28,6 +30,7 @@ Read the smallest relevant file first. Entries are intentionally concise and pra
 | File | Focus | Example terms |
 |---|---|---|
 | [`logic-and-measurement/truth-evidence-and-metrics.md`](logic-and-measurement/truth-evidence-and-metrics.md) | Evidence quality and metric traps | vacuously true, denominator blindness, Goodhart's law |
+| [`product-and-evolution/product-judgment-and-adoption.md`](product-and-evolution/product-judgment-and-adoption.md) | Activation, product quality, capability growth, user value | job to be done, time to value, pit of success, friction log |
 | [`product-and-evolution/contracts-and-change.md`](product-and-evolution/contracts-and-change.md) | Compatibility, rollout, API and product evolution | Hyrum's law, backward compatibility, canary release |
 
 ## Entry shape

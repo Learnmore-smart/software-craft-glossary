@@ -3,7 +3,7 @@
 
   <br />
 
-  <img src="https://img.shields.io/badge/terms-113-38e1c6?style=for-the-badge&labelColor=081122" alt="113 terms" />
+  <img src="https://img.shields.io/badge/terms-159-38e1c6?style=for-the-badge&labelColor=081122" alt="159 terms" />
   <img src="https://img.shields.io/badge/format-agent%20skill-8c75ff?style=for-the-badge&labelColor=081122" alt="Agent skill format" />
   <img src="https://img.shields.io/badge/license-MIT-5fd8ff?style=for-the-badge&labelColor=081122" alt="MIT license" />
 
@@ -18,10 +18,10 @@
 
 **Software Craft Glossary** is both:
 
-1. a human-readable lexicon of **113 named software-craft concepts**, and
+1. a human-readable lexicon of **159 named software-craft concepts**, and
 2. an installable agent skill that helps AI coding assistants choose the right concept at the right moment.
 
-It starts from twelve ideas popularized in a public X post — coyote time, hitstop, optimistic UI, linearizability, and friends — then expands them into a broader working vocabulary across UX, interaction feel, resilience, distributed systems, performance, measurement, and product evolution.
+It starts from twelve ideas popularized in a public X post — coyote time, hitstop, optimistic UI, linearizability, and friends — then expands them into a broader working vocabulary across UX, interaction feel, copy clarity, visual consistency, resilience, distributed systems, performance, measurement, product judgment, and product evolution.
 
 The point is not jargon. The point is compression: a good name lets a team see a tradeoff that would otherwise remain invisible.
 
@@ -40,12 +40,15 @@ The point is not jargon. The point is compression: a good name lets a team see a
 | Navigation | [`terms/ux/navigation-and-information-architecture.md`](terms/ux/navigation-and-information-architecture.md) | findability, labels, hierarchy, orientation |
 | Async UX | [`terms/ux/async-states-and-feedback.md`](terms/ux/async-states-and-feedback.md) | loading, optimism, rollback, stale data, reconciliation |
 | Layout stability | [`terms/ux/layout-stability.md`](terms/ux/layout-stability.md) | CLS, content jumping, reserved space, font/hydration shifts |
+| Visual consistency | [`terms/ux/visual-consistency-and-density.md`](terms/ux/visual-consistency-and-density.md) | hierarchy, tokens, alignment, radii, density |
+| Copy clarity | [`terms/ux/copy-and-content-clarity.md`](terms/ux/copy-and-content-clarity.md) | microcopy, labels, action language, scanability |
 | Accessibility | [`terms/ux/accessibility-and-inclusion.md`](terms/ux/accessibility-and-inclusion.md) | keyboard, focus, reduced motion, color independence |
 | Resilience | [`terms/resilience/failure-design-and-flow-control.md`](terms/resilience/failure-design-and-flow-control.md) | partial failure, timeouts, retries, backpressure |
 | Concurrency | [`terms/systems/concurrency-and-progress.md`](terms/systems/concurrency-and-progress.md) | safety, liveness, deadlock, races, starvation |
 | Distribution | [`terms/systems/consistency-and-distribution.md`](terms/systems/consistency-and-distribution.md) | linearizability, consensus, quorum, split brain |
 | Performance | [`terms/systems/performance-and-resource-flow.md`](terms/systems/performance-and-resource-flow.md) | tail latency, queues, saturation, bottlenecks |
 | Measurement | [`terms/logic-and-measurement/truth-evidence-and-metrics.md`](terms/logic-and-measurement/truth-evidence-and-metrics.md) | false positives, denominators, bias, metric traps |
+| Product judgment | [`terms/product-and-evolution/product-judgment-and-adoption.md`](terms/product-and-evolution/product-judgment-and-adoption.md) | jobs, activation, defaults, capability, friction |
 | Evolution | [`terms/product-and-evolution/contracts-and-change.md`](terms/product-and-evolution/contracts-and-change.md) | compatibility, contracts, rollout, deprecation |
 
 The compact index is in [`terms/README.md`](terms/README.md).

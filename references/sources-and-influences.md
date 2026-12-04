@@ -13,12 +13,15 @@ The post seeded the initial twelve-term set. The repository does not reproduce t
 The expanded vocabulary draws on well-known ideas from:
 
 - human-computer interaction and usability — affordances, signifiers, recognition over recall, cognitive load, visibility of system status, information scent, progressive disclosure;
-- interface motion and game feel — hitstop, impact frames, direct manipulation, interruptibility, velocity continuity, rubber-banding;
+- interface motion and game feel — hitstop, impact frames, direct manipulation, interruptibility, velocity continuity, rubber-banding, frequency-sensitive motion, and juice;
+- content design — microcopy, verb-first labels, front-loading, one clear action, and layout-led explanation;
+- visual design systems — hierarchy, stable identity, design tokens, optical alignment, concentric radius, tabular numerals, and information density;
 - accessibility practice — keyboard operability, focus visibility, reduced motion, color independence, accessible names;
-- resilience engineering — graceful degradation, timeouts, circuit breakers, backoff, backpressure, load shedding;
-- concurrent and distributed systems — liveness, safety, deadlock freedom, atomicity, consensus, quorum, linearizability, fencing tokens;
-- performance analysis — tail latency, saturation, queueing, Little's law, bottlenecks;
+- resilience engineering — graceful degradation, timeouts, circuit breakers, backoff, backpressure, load shedding, idempotency;
+- concurrent and distributed systems — liveness, safety, deadlock freedom, atomicity, consensus, quorum, linearizability, fencing tokens, local-first sync, and last-write-wins;
+- performance analysis — tail latency, saturation, queueing, Little's law, bottlenecks, cold starts, debounce, and throttle;
 - measurement and reasoning — false positives/negatives, base rates, selection effects, Goodhart's law, correlation versus causation;
+- product judgment — jobs to be done, time to value, pits of success, sensible defaults, escape hatches, paper cuts, friction logs, Kano, peak-end effects, and dogfooding;
 - software evolution — compatibility, contracts, feature flags, staged rollout, and deprecation.
 
 ## Term-selection standard
