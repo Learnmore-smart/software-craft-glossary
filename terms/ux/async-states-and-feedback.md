@@ -18,7 +18,7 @@ Concepts for networked software, uncertain timing, and user trust while work is 
 
 ### Skeleton screen
 
-**Meaning.** A placeholder shaped like the content that is loading, used to preserve structure and make progress visible.
+**Meaning.** Skeleton screens / placeholders are shaped like the content that is loading, preserving structure and making progress visible.
 
 **Use.** Feeds, cards, profiles, dashboards, tables, article pages, and first-load experiences.
 
@@ -142,7 +142,6 @@ Concepts for networked software, uncertain timing, and user trust while work is 
 
 **Adjacent.** Perceived latency, loading priority, stale-while-revalidate, optimistic UI.
 
-
 ### Animate the result, not the wait
 
 **Meaning.** Motion should explain what changed when work completes rather than decorate the waiting period. A meaningful transition preserves continuity; a busy spinner only fills time.
@@ -156,7 +155,6 @@ Concepts for networked software, uncertain timing, and user trust while work is 
 **Verify.** Inspect interaction recordings: the first useful result should arrive as early as possible, and motion should clarify rather than extend the wait.
 
 **Adjacent.** Perceived latency, skeleton screen, spatial continuity, interruptibility.
-
 
 ### Complete state coverage
 
@@ -172,7 +170,6 @@ Concepts for networked software, uncertain timing, and user trust while work is 
 
 **Adjacent.** Empty state, graceful degradation, error prevention and recovery, optimistic UI.
 
-
 ### Empty state
 
 **Meaning.** The designed experience shown when a valid screen has nothing to display yet. A good empty state explains what the space is for and how to make it useful.
@@ -187,3 +184,30 @@ Concepts for networked software, uncertain timing, and user trust while work is 
 
 **Adjacent.** Complete state coverage, microcopy, onboarding, sensible defaults.
 
+### Instant feedback
+
+**Meaning.** The interface acknowledges input immediately, even when the real work finishes later. The first response confirms that the action was received; it does not falsely claim completion.
+
+**Use.** Button presses, toggles, drag start, form submission, capture controls, and any interaction where silence would feel like a missed input.
+
+**Ask.** What changes within the first frame or first perceptible instant after input, before network or computation results are known?
+
+**Moves.** Use pressed states, optimistic affordances, haptics, sound, or immediate visual transitions; clearly separate acknowledgement from final success or failure.
+
+**Verify.** Measure input-to-first-visible-response on target devices and compare it with time-to-final-result; test slow and failed operations.
+
+**Adjacent.** Perceived latency, optimistic UI, response time limits, hitstop.
+
+### Loading masking (corridors, elevators, fades)
+
+**Meaning.** Waiting is hidden inside an action the user already expects to take time, such as moving through a corridor, riding an elevator, or crossing a fade transition.
+
+**Use.** World streaming, large asset loads, level transitions, multiplayer matchmaking, media startup, and heavyweight application navigation.
+
+**Ask.** Can necessary loading happen behind motion or narration that preserves momentum instead of interrupting it with a visible wait?
+
+**Moves.** Prefetch behind constrained spaces, gate progress with natural animation or dialogue, use fades to hide asset swaps, and always provide a fallback when loading exceeds the mask.
+
+**Verify.** Measure exposed waiting under realistic disk/network conditions and test low-end paths where the mask is shorter than the load.
+
+**Adjacent.** Prefetch on intent, perceived latency, skeleton screen, animate the result, not the wait.

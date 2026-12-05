@@ -116,7 +116,7 @@ Concepts for how users experience speed, effort, meaning, and control.
 
 ### Signifier
 
-**Meaning.** The explicit cue that communicates where an action is possible. An affordance may exist, but users need a perceptible sign to discover it.
+**Meaning.** The explicit cue that communicates where an action is possible. Signifiers make affordances discoverable; an affordance may exist, but users need a perceptible sign to discover it.
 
 **Use.** Icon-only controls, hidden gestures, truncation, expandable sections, drag-and-drop, and nested menus.
 
