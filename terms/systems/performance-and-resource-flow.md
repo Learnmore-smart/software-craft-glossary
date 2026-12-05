@@ -100,7 +100,7 @@ Concepts for how latency, throughput, queues, and bottlenecks behave under real 
 
 **Adjacent.** Thundering herd, hot key, backoff and jitter, load shedding.
 
-### Debounce and throttle
+### Debounce / throttle
 
 **Meaning.** Two rate-shaping techniques for bursts of events: debounce waits for a quiet period before acting, while throttle acts at a bounded rate during continuous activity.
 
