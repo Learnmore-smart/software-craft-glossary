@@ -185,7 +185,7 @@ Concepts for designing around real human timing, mistakes, uncertainty, and reco
 
 **Verify.** Kill the network, reload, crash the client, and edit concurrently; verify that user-visible work and save state survive accurately.
 
-**Adjacent.** No lost work, local-first, debounce and throttle, reconciliation.
+**Adjacent.** No lost work, local-first, debounce / throttle, reconciliation.
 
 
 ### No lost work

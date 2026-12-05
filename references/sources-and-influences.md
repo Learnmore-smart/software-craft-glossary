@@ -12,17 +12,18 @@ The post seeded the initial twelve-term set. The repository does not reproduce t
 
 The expanded vocabulary draws on well-known ideas from:
 
-- human-computer interaction and usability — affordances, signifiers, recognition over recall, cognitive load, visibility of system status, information scent, progressive disclosure;
-- interface motion and game feel — hitstop, impact frames, direct manipulation, interruptibility, velocity continuity, rubber-banding, frequency-sensitive motion, and juice;
-- content design — microcopy, verb-first labels, front-loading, one clear action, and layout-led explanation;
-- visual design systems — hierarchy, stable identity, design tokens, optical alignment, concentric radius, tabular numerals, and information density;
-- accessibility practice — keyboard operability, focus visibility, reduced motion, color independence, accessible names;
-- resilience engineering — graceful degradation, timeouts, circuit breakers, backoff, backpressure, load shedding, idempotency;
-- concurrent and distributed systems — liveness, safety, deadlock freedom, atomicity, consensus, quorum, linearizability, fencing tokens, local-first sync, and last-write-wins;
-- performance analysis — tail latency, saturation, queueing, Little's law, bottlenecks, cold starts, debounce, and throttle;
-- measurement and reasoning — false positives/negatives, base rates, selection effects, Goodhart's law, correlation versus causation;
-- product judgment — jobs to be done, time to value, pits of success, sensible defaults, escape hatches, paper cuts, friction logs, Kano, peak-end effects, and dogfooding;
-- software evolution — compatibility, contracts, feature flags, staged rollout, and deprecation.
+- human-computer interaction and usability — affordances, signifiers, recognition over recall, cognitive load, visibility of system status, information scent, progressive disclosure, Fitts's law, Hick's law, and consistency;
+- interface motion and visual design — direct manipulation, interruptibility, velocity continuity, rubber-banding, hierarchy, stable identity, design tokens, optical alignment, Gestalt grouping, and information density;
+- content design and accessibility — microcopy, verb-first labels, front-loading, localization, keyboard operability, controller navigation, reduced motion, remapping, captions, legibility, and safe areas;
+- resilience engineering and software evolution — graceful degradation, timeouts, circuit breakers, backoff, backpressure, load shedding, idempotency, compatibility, contracts, staged rollout, deprecation, and kill switches;
+- concurrent and distributed systems — liveness, safety, deadlock freedom, livelock, atomicity, consensus, quorum, linearizability, replication, and split-brain behavior;
+- performance analysis — tail latency, saturation, queueing, Little's law, bottlenecks, cold starts, debounce, throttle, caching, and resource flow;
+- game feel, locomotion, and animation — jump forgiveness, acceleration and friction curves, camera behavior, hitstop, animation cancelling, squash and stretch, root motion, motion matching, inverse kinematics, haptics, telegraphing, and weight;
+- game design, world guidance, and audio — core loops, flow, emergence, mastery, meaningful choice, environmental storytelling, landmarks, onboarding, diegetic interfaces, spatial audio, occlusion, reverb, ambience, variation, and adaptive music;
+- real-time simulation and multiplayer networking — client-side prediction, reconciliation, interpolation, lag compensation, rollback, authoritative servers, tick rate, clock synchronization, determinism, fixed timesteps, and large-world coordinates;
+- real-time rendering and engine performance — frame pacing, streaming, batching, culling, physically based rendering, global illumination, ray tracing, shadows, reflections, materials, atmosphere, post-processing, anti-aliasing, virtualized geometry, vegetation, profiling, and GPU budgets;
+- verification, testing, and look development — invariants, fuzzing, property-based testing, golden tests, visual regression, regression gates, crash reporting, telemetry, playtesting, A/B captures, blind review, reference matching, and controlled look-development scenes;
+- product judgment — jobs to be done, time to value, pits of success, sensible defaults, escape hatches, paper cuts, friction logs, Kano, peak-end effects, and dogfooding.
 
 ## Term-selection standard
 

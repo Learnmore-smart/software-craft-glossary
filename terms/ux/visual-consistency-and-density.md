@@ -99,3 +99,45 @@ Concepts for stable visual identity, hierarchy, alignment, typography, and infor
 **Verify.** Measure scanning time, error rate, zoom usage, and task completion across expert and novice users at realistic data volumes.
 
 **Adjacent.** Visual hierarchy, progressive disclosure, cognitive load, optical alignment.
+
+### Gestalt principles
+
+**Meaning.** People perceive interface elements as grouped or related through proximity, similarity, continuity, closure, and common motion rather than through labels alone.
+
+**Use.** Grouping controls, separating sections, comparing items, designing data-dense screens, and diagnosing why users misread structure.
+
+**Ask.** Which elements look like they belong together, and does that visual grouping match the actual functional grouping?
+
+**Moves.** Use spacing before borders, consistent shapes for consistent meanings, aligned continuations for related flows, and common fate sparingly for synchronized behavior.
+
+**Verify.** Squint-test or blur screens, inspect grouping at multiple densities, and ask users which items they think are related before explaining the design.
+
+**Adjacent.** Visual hierarchy, information density, optical alignment, content hierarchy.
+
+### Consistency / standards
+
+**Meaning.** Similar things should look, behave, and respond similarly, while established platform conventions should be followed unless there is a strong reason to depart.
+
+**Use.** Design systems, controls, keyboard shortcuts, navigation patterns, platform expectations, terminology, and review of accidental variation.
+
+**Ask.** Would a user expect this to work like the similar thing they already learned here or on the platform?
+
+**Moves.** Reuse tokens and components, document meaningful exceptions, align with platform conventions, and remove one-off variations that carry no informational value.
+
+**Verify.** Audit comparable flows side by side, inspect shortcut and control mappings, and test whether users transfer knowledge correctly.
+
+**Adjacent.** Jakob's law, stable identity, design tokens, mental model.
+
+### Safe area / overscan
+
+**Meaning.** Important interface content must remain inside the portion of the display guaranteed to be visible and unobstructed, accounting for notches, system chrome, rounded corners, TVs, and overscan.
+
+**Use.** Mobile layouts, game HUDs, console interfaces, fullscreen media, kiosk displays, subtitles, and edge-aligned controls.
+
+**Ask.** Can every critical label, control, and status remain visible on the least forgiving supported display?
+
+**Moves.** Respect platform safe-area insets, reserve overscan margins for television output, keep decorative bleed separate from interactive content, and test device-specific cutouts.
+
+**Verify.** Inspect the UI on devices with notches, rotated orientations, display scaling, TV overscan fixtures, and system UI overlays.
+
+**Adjacent.** Hit target size, readable text at distance, layout stability, zoom and reflow.

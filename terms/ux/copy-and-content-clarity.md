@@ -71,3 +71,17 @@ Concepts for interface language, action labels, information ordering, and lettin
 **Verify.** Test truncated widths and screen-reader output; measure scanning speed and mistaken selection among similar items.
 
 **Adjacent.** Microcopy, information scent, visual hierarchy, progressive disclosure.
+
+### Localization
+
+**Meaning.** Copy, formatting, layout, imagery, and interaction details are adapted for a language and locale rather than merely translated word for word.
+
+**Use.** International products, pluralization, dates, currency, input methods, names, reading order, legal copy, and content expansion or contraction.
+
+**Ask.** Does the design still make sense when strings double in length, plural rules change, or the reading direction reverses?
+
+**Moves.** Externalize strings, use locale-aware formatting, avoid concatenated sentences, support pseudolocalization, plan flexible layout, and review meaning with native speakers.
+
+**Verify.** Test long and short locales, right-to-left layouts, plural/cardinal edge cases, mixed-direction text, truncation, and locale-specific formats.
+
+**Adjacent.** Microcopy, front-loading, readable text at distance, accessibility.
