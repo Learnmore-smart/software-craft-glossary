@@ -5,7 +5,7 @@
 
   <img src="https://img.shields.io/badge/terms-435-38e1c6?style=for-the-badge&labelColor=081122" alt="435 terms" />
   <img src="https://img.shields.io/badge/format-agent%20skill-8c75ff?style=for-the-badge&labelColor=081122" alt="Agent skill format" />
-  <img src="https://img.shields.io/badge/license-MIT-5fd8ff?style=for-the-badge&labelColor=081122" alt="MIT license" />
+  <img src="https://img.shields.io/badge/license-MITNA--1.0-E11D48?style=for-the-badge&labelColor=081122" alt="MIT license" />
 
   <br /><br />
 
